@@ -1,1 +1,2 @@
 Goal: Learn Git with my friend.
+Lesson 1: I can create a repository.
