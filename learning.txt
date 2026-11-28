@@ -1,2 +1,3 @@
 Goal: Learn Git with my friend.
 Lesson 1: I can create a repository.
+Lesson 2: I understand staging.
